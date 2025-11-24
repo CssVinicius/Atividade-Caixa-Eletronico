@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=scr, initial-scale=1.0">
+    <title>Caixa Eletronico, atividade feita em aula. Faltei no dia e fiz depois</title>
+</head>
+<body>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 40px;
+        }
+        h1 {
+            color: #6ae1ff;
+        }
+        h2 {
+            color: #7678ff;
+        }
+        h3 {
+            color: #6ae1ff;}
+    </style>
+  <h1> Atividade - Caixa Eletrônicoo (Vinicius Rosa)</h1>
+  <h3> Essa atividade foi feita em sala de aula no dia 18 de novembro de 2025 às 12:00, porem como faltei estou entregand apos a data.</h3>
+    <script>
+        let valorReal = Number(prompt("Valor que sera sacado em notas/moedas:"));
+        let valorInicial = valorReal;
+        let valorCemreais = 0;
+        let valorCinquentareais = 0;
+        let valorVintereais = 0;
+        let valorDezreais = 0;
+        let valorCincoreais = 0;
+        let valorDoisreais = 0;
+        let valorUmreal = 0;
+
+        while(valorReal >0){
+            if(valorReal >= 100){
+                valorCemreais++;
+                valorReal -= 100;
+        } else if(valorReal >= 50){
+                valorCinquentareais++;
+                valorReal -= 50;
+        } else if(valorReal >= 20){
+                valorVintereais++;
+                valorReal -= 20;
+        } else if(valorReal >= 10){
+                valorDezreais++;
+                valorReal -= 10;
+        } else if(valorReal >= 5){
+                valorCincoreais++;
+                valorReal -= 5;
+        } else if(valorReal >= 2){
+                valorDoisreais++;
+                valorReal -= 2;
+        } else {
+                valorUmreal++;
+                valorReal -= 1;
+        }
+    }
+        document.body.innerHTML += `<h2>Valor total R$ ${valorInicial}, precisa de: </h2>
+        <p>R$ 100:  ${valorCemreais} </p>
+        <p>R$ 50:  ${valorCinquentareais} </p>
+        <p>R$ 20:  ${valorVintereais} </p>
+        <p>R$ 10:  ${valorDezreais} </p>
+        <p>R$ 5:  ${valorCincoreais} </p>
+        <p>R$ 2:  ${valorDoisreais} </p>
+        <p>R$ 1:  ${valorUmreal} </p>`;
+        
+
+    </script>
+</body>
+</html>
